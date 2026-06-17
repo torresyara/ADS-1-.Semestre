@@ -1,11 +1,13 @@
+Reposit√≥rio destinado ao armazenamento dos documentos e atividades realizadas no 1¬∫ semestre do curso de An√°lise e Desenvolvimento da FATEC Lins, nas disciplinas de Algoritmos e L√≥gica de Programa√ß√£o, Engenharia de Software e Projeto Integrador I.
 
-# Projeto Integrador ADS 
-RepositÛrio destinado ao armazenamento dos documentos e atividades realizadas no 1∫ semestre do curso de An·lise e Desenvolvimento da FATEC Lins, nas disciplinas de Algoritmos e LÛgica de ProgramaÁ„o, Engenharia de Software e Projeto Integrador I.
 ## Integrantes
 
-- Nome 1
-- Nome 
+Geovanna Rocha
+Giulia Gentil
+Isabela Erm√≠nia 
+Rafaela Cavalheiro
+Yara Torres de Souza
 
-## DescriÁ„o
+##Descri√ß√£o
 
-Este projeto tem como objetivo ...
+O projeto foi um estudo de caso de um sistema que permite a cria√ß√£o de question√°rios por senha, incluindo descri√ß√£o de requisitos, diagramas de caso de uso, c√≥digo, fluxograma e pitch.
