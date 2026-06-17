@@ -2,10 +2,10 @@ Repositório destinado ao armazenamento dos documentos e atividades realizadas n
 
 ## Integrantes
 
-Geovanna Rocha
-Giulia Gentil
-Isabela Ermínia 
-Rafaela Cavalheiro
+Geovanna Rocha\
+Giulia Gentil\
+Isabela Ermínia \
+Rafaela Cavalheiro\
 Yara Torres de Souza
 
 ## Descrição
