@@ -8,6 +8,6 @@ Isabela Ermínia
 Rafaela Cavalheiro
 Yara Torres de Souza
 
-##Descrição
+## Descrição
 
 O projeto foi um estudo de caso de um sistema que permite a criação de questionários por senha, incluindo descrição de requisitos, diagramas de caso de uso, código, fluxograma e pitch.
